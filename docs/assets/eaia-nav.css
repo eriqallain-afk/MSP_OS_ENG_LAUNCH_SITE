@@ -1,0 +1,34 @@
+/* Navigation EA|IA — référence : index.html (deux rangées).
+   Cette feuille, chargée en dernier, remplace les anciennes variantes locales. */
+body nav.eaia-global-nav,body nav.eaia-global-nav *{box-sizing:border-box!important}
+body nav.eaia-global-nav{
+ display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;gap:8px!important;
+ width:100%!important;max-width:none!important;min-width:0!important;height:auto!important;min-height:0!important;max-height:none!important;
+ margin:0!important;padding:16px 48px!important;border:0!important;border-bottom:1px solid rgba(200,149,42,.18)!important;
+ background:rgba(0,0,0,.92)!important;position:sticky!important;top:0!important;left:auto!important;right:auto!important;z-index:100!important;
+ backdrop-filter:blur(24px)!important;overflow:visible!important;font-family:'Outfit',system-ui,sans-serif!important;
+}
+body nav.eaia-global-nav>a.nav-brand{
+ display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:flex-start!important;align-self:flex-start!important;
+ gap:2px!important;flex:0 0 auto!important;max-width:100%!important;min-width:0!important;width:auto!important;height:auto!important;
+ margin:0!important;padding:0!important;text-decoration:none!important;border:0!important;overflow:visible!important;
+}
+body nav.eaia-global-nav .nav-logo-text{display:block!important;font:600 30px/1 'Cormorant Garamond',Georgia,serif!important;letter-spacing:4px!important;white-space:nowrap!important;margin:0!important;padding:0!important}
+body nav.eaia-global-nav .nav-logo-text .ea{color:#C8952A!important}
+body nav.eaia-global-nav .nav-logo-text .sep{color:rgba(200,149,42,.5)!important;margin:0 2px!important}
+body nav.eaia-global-nav .nav-logo-text .ia{background:linear-gradient(155deg,#545C6B 0%,#A8B0BF 25%,#D8DCE8 48%,#E4E8F4 55%,#9EA6B5 75%,#545C6B 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:#D8DCE8!important}
+body nav.eaia-global-nav .nav-tagline{display:block!important;font:400 12px/1.35 'JetBrains Mono',monospace!important;color:rgba(200,149,42,.64)!important;letter-spacing:3px!important;text-transform:uppercase!important;white-space:normal!important;overflow-wrap:normal!important;margin:0!important;padding:0!important;max-width:100%!important}
+body nav.eaia-global-nav .nav-row{display:flex!important;align-items:center!important;justify-content:space-between!important;flex-wrap:nowrap!important;width:100%!important;min-width:0!important;gap:32px!important;margin:0!important;padding:0!important}
+body nav.eaia-global-nav .nav-links{display:flex!important;align-items:center!important;justify-content:flex-start!important;flex:1 1 auto!important;flex-wrap:wrap!important;gap:22px!important;list-style:none!important;min-width:0!important;max-width:100%!important;overflow:visible!important;margin:0!important;padding:0!important}
+body nav.eaia-global-nav .nav-links li{display:block!important;flex:0 0 auto!important;list-style:none!important;padding:0!important;margin:0!important;min-width:0!important}
+body nav.eaia-global-nav .nav-links a{display:block!important;font:600 11px/1.4 'Outfit',system-ui,sans-serif!important;color:rgba(255,255,255,.56)!important;letter-spacing:1.5px!important;text-transform:uppercase!important;text-decoration:none!important;white-space:nowrap!important;transition:color .2s!important;padding:3px 0!important;border:0!important}
+body nav.eaia-global-nav .nav-links a:hover,body nav.eaia-global-nav .nav-links a:focus-visible{color:#E4B84A!important}
+body nav.eaia-global-nav a.nav-cta{display:inline-flex!important;align-items:center!important;justify-content:center!important;flex:0 0 auto!important;min-width:0!important;max-width:none!important;width:auto!important;min-height:0!important;height:auto!important;max-height:none!important;overflow:visible!important;margin:0!important;padding:10px 28px!important;border:1px solid #C8952A!important;border-radius:0!important;background:transparent!important;color:#C8952A!important;font:700 11px/1.4 'JetBrains Mono',monospace!important;letter-spacing:2px!important;text-align:center!important;text-transform:uppercase!important;text-decoration:none!important;white-space:nowrap!important;transition:all .25s!important}
+body nav.eaia-global-nav a.nav-cta:hover{background:#C8952A!important;color:#000!important}
+body nav.eaia-global-nav a:focus-visible,.eaia-local-nav a:focus-visible{outline:2px solid #E4B84A;outline-offset:3px}
+.eaia-local-nav{display:flex;flex-wrap:wrap;gap:8px 22px;padding:12px 48px;border-bottom:1px solid rgba(200,149,42,.18);background:#0e0e0e;color:#D8DCE8;font:500 13px/1.5 'Outfit',system-ui,sans-serif}
+.eaia-local-nav a{color:inherit;text-decoration:none}.eaia-local-nav a:hover{color:#E4B84A}
+@media(max-width:1280px){body nav.eaia-global-nav{padding-inline:32px!important}body nav.eaia-global-nav .nav-links{gap:16px!important}body nav.eaia-global-nav .nav-row{gap:20px!important}}
+@media(max-width:960px){body nav.eaia-global-nav{padding-inline:24px!important}body nav.eaia-global-nav .nav-links{flex-wrap:nowrap!important;overflow-x:auto!important;overflow-y:hidden!important;scrollbar-width:thin;scrollbar-color:#C8952A transparent;padding:5px 0!important}body nav.eaia-global-nav .nav-row{gap:14px!important}.eaia-local-nav{padding-inline:24px}}
+@media(max-width:680px){body nav.eaia-global-nav{padding:12px 16px!important;gap:9px!important}body nav.eaia-global-nav .nav-tagline{font-size:9px!important;letter-spacing:1.4px!important}body nav.eaia-global-nav .nav-row{gap:10px!important}body nav.eaia-global-nav .nav-links{gap:14px!important}body nav.eaia-global-nav .nav-links a{font-size:10px!important;letter-spacing:1px!important}body nav.eaia-global-nav a.nav-cta{padding:8px 10px!important;font-size:9px!important;letter-spacing:.5px!important}.eaia-local-nav{padding-inline:16px}}
+@media(prefers-reduced-motion:reduce){body nav.eaia-global-nav a{transition:none!important}}
