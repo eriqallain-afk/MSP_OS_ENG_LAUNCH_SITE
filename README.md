@@ -25,8 +25,9 @@ Toute mise à jour du manifest IT doit être répercutée ici (voir `CLAUDE.md` 
 
 ## Tarification affichée
 
-Grille de relancement (CAD, avant taxes) : **Starter 219 $ · Pro 499 $ · MSP 749 $ ·
-Enterprise 995 $ par mois**, implantation 345 $ (frais unique), remise annuelle −15 %.
+Grille décidée par EA le 2026-12-20 (CAD, avant taxes), prix par firme avec techniciens inclus :
+**Starter 219 $ (3 techs, +45 $) · Pro 499 $ (5, +55 $) · MSP 849 $ (8, +65 $) ·
+Enterprise 1 295 $ (12, +79 $) par mois**, implantation 345 $ (frais unique), remise annuelle −15 %.
 Prix d'appel affiché sur `index.html` et `entreprises.html` : « à partir de 219 $ ».
 
 ## Gates CI (bloquants)

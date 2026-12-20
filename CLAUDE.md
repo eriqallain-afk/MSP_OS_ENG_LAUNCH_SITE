@@ -100,22 +100,23 @@ pour éviter une retouche du site à chaque ajout côté IT.
 
 ### Tarification affichée
 
-Grille de relancement (CAD, avant taxes), décidée par EA le 2026-09-15 :
+Grille décidée par EA le 2026-12-20 (CAD, avant taxes). Facturation **par firme**, avec un nombre de techniciens inclus et un supplément par technicien additionnel :
 
-| Version | Prix affiché |
-|---|---|
-| Starter | 219 $/mois |
-| Pro | 499 $/mois |
-| MSP | 749 $/mois |
-| Enterprise | 995 $/mois |
-| Implantation | 345 $ (frais unique) |
-| Remise annuelle | −15 % |
+| Version | Prix de base | Techniciens inclus | Technicien additionnel |
+|---|---|---|---|
+| Starter | 219 $/mois | 3 | 45 $/mois |
+| Pro | 499 $/mois | 5 | 55 $/mois |
+| MSP | 849 $/mois | 8 | 65 $/mois |
+| Enterprise | 1 295 $/mois | 12 | 79 $/mois |
+| Implantation | 345 $ (frais unique) | | |
+| Remise annuelle | −15 % | | |
+| Agent hors version | 49 $/mois | | |
 
+Offre de lancement affichée : −25 % le premier mois (164 / 374 / 637 / 971 $).
 Prix d'appel affiché sur `index.html` et `entreprises.html` : « à partir de 219 $ ».
-La grille canonique est **celle du site**. Depuis le 2026-10-27, `IT/00_DOCS/DOCUMENTATION_PRODUIT_MSP_Intelligence_AI.md`,
-`IT/00_DOCS/MATRICE_COUT_MSP_Intelligence_IT_V1.md`, `PLAN_AFFAIRES_FINANCEMENT_BANCAIRE_V1.md` et `PROSPECTION_MSP_V2.md` sont **alignés** sur elle ;
-les anciennes grilles (249/549/999/1 799 $ · 299/449/599 $ · paliers par technicien) ne subsistent que dans deux documents marqués *historiques*.
-La page affiche « Prix ajusté selon le nombre d'utilisateurs, le forfait de support, les agents activés » : l'**unité de facturation** reste à confirmer par EA.
+Composition des versions (cumul) : Starter 5 agents · Pro 16 · MSP 36 · Enterprise 37 — source détaillée : `IT/IT-SHARED/50_DOCUMENTATION/AGENT_BOOKS/`.
+La grille est **identique** dans `IT/00_DOCS/MATRICE_COUT_MSP_Intelligence_IT_V1.md` (v1.2), la documentation produit, le plan d'affaires et la prospection.
+⚠️ `docs/msp-preview.html` est un miroir ancien (grille 249/549/999/1 799 $) non resynchronisé : vérifier s'il est encore servi par GitHub Pages.
 
 ### Avant toute mise en ligne
 1. Lancer le scan d'anonymisation (0 occurrence)
@@ -161,6 +162,8 @@ Les workflows `normalize-casepage-headers` et `update-contact-email` de l'autre 
 
 ---
 
+*CLAUDE.md v1.3 — MSP OS Engine Launch Site — Mis à jour le 2026-12-20*
+*v1.3 : grille décidée par EA le 2026-12-20 (219 / 499 / 849 / 1 295 $, techniciens inclus + supplément), versions recomposées (5 / 16 / 36 / 37 agents), tuiles playbooks 29 → 31 sur `msp-preview.html`.*
 *CLAUDE.md v1.2 — MSP OS Engine Launch Site — Mis à jour le 2026-10-27*
 *v1.2 : compteurs recomptés sur IT (97 → 98 runbooks, 29 → 31 playbooks actifs), `msp-demos.html` 24 → 38 agents, mention erronée « 3 agents métier » retirée de `msp-preview.html`, grille de prix unifiée avec la documentation du repo IT.*
 *v1.1 : révision du contenu des pages de lancement — compteurs resynchronisés sur le manifest IT (24 → 38 agents), nouvelle grille tarifaire de relancement (219/499/749/995 $), MODULE_RISK_ENGINE présenté comme actif en production, ajout d'IT-CoachTECH, inventaire réel des pages (entreprises.html, clarification), 2 gates CI documentés.*
